@@ -292,8 +292,8 @@ packages:
     resolution: {integrity: sha512-ZqRXc+tZukToSNmh5C2iWMSoV3X1YUcPbqEM4DkEG5tNQXrQUZCNVGGv3IuicnkMtPfGf3Xtp8WCXs295iQ1pQ==}
     engines: {node: '>= 0.10.0'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   cssstyle@4.6.0:
@@ -1559,7 +1559,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -1932,7 +1932,7 @@ snapshots:
     dependencies:
       bluebird: 3.7.2
       camel-case: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       deepmerge: 4.3.1
       highlight.js: 11.11.1
       htmlparser2: 7.2.0
@@ -1942,7 +1942,7 @@ snapshots:
   hexo-util@3.3.0:
     dependencies:
       camel-case: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       deepmerge: 4.3.1
       highlight.js: 11.11.1
       htmlparser2: 9.1.0
@@ -1952,7 +1952,7 @@ snapshots:
   hexo-util@4.0.0:
     dependencies:
       camel-case: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       deepmerge: 4.3.1
       highlight.js: 11.11.1
       htmlparser2: 10.0.0
